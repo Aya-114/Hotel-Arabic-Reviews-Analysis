@@ -1,7 +1,3 @@
-Absolutely! Here’s a polished, professional README tailored for your hotel reviews analysis project. You can copy this directly into your GitHub repository:
-
----
-
 # Hotel Reviews Sentiment Analysis & EDA
 
 **Project Overview**
@@ -83,8 +79,4 @@ pip install -r requirements.txt
 
 This project is licensed under the MIT License.
 
----
-
-If you want, I can also **design a version with badges, GIFs, and screenshots** to make the GitHub repo visually stunning and more professional—perfect for showing off in your portfolio.
-
-Do you want me to do that next?
+--=
