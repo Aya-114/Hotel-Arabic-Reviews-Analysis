@@ -37,7 +37,7 @@ This project provides a comprehensive analysis of hotel customer reviews to extr
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/yourusername/hotel-reviews-analysis.git
+git clone https://github.com/Aya-114/hotel-reviews-analysis.git
 ```
 
 2. Install required Python packages:
